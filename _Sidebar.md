@@ -1,4 +1,4 @@
-# WIKI HOME PAGE
+# [WIKI HOME PAGE](https://github.com/geebles/Super-AIO/wiki)
 ## Getting Started
 * [Mode Button Shortcut Keys](https://github.com/geebles/Super-AIO/wiki/Mode-Button-Shortcut-Keys)
 ## Software Setup
