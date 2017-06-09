@@ -46,7 +46,7 @@ Repeat on other hole:
 ![Repeat](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/COMMON/GBO_BUTTON_WELLS/10.jpg)
 
 ## Glue the wells
-## Prepare button wells
+### Prepare button wells
 Get your parts, and work out how you want to fit it. Begin by sanding down the areas to glue:
 
 ![Prepare](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/COMMON/GBO_BUTTON_WELLS_GLUE/1.jpg)
