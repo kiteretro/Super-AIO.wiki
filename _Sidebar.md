@@ -12,7 +12,7 @@
 ## Build Guides
 ### Pi Zero
 * SAIO v0.5e1
-* SAIO v0.6c
+* [SAIO v0.6c](https://github.com/geebles/Super-AIO/wiki/Pi-Zero-SAIO-v0.6c)
 ### Pi 3
 * SAIO v0.5e1
 * SAIO v0.6c
