@@ -12,7 +12,7 @@ The through hole pins cannot be used in a standard way, because the Pi must be f
 
 ## Building with V0.6C
 
-1. Prepare the Pi by:
+### Prepare the Pi
 * Cutting the corner out
 * Trimming the USB pads with a knife
 * Soldering the USB pads
@@ -21,10 +21,12 @@ The through hole pins cannot be used in a standard way, because the Pi must be f
 
 ![Prepare Pi](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/1.jpg)
 
-2. Break the through hole pins into 2x 2pin rows, and 2x 18pin rows:
+### Prepare through hole headers
+Break the through hole pins into 2x 2pin rows, and 2x 18pin rows:
 
 ![Prepare pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/2.jpg)
 
+### Push plastic on headers down
 Place the 2x pin rows into the Pi, and place on top of a hard metal object (pictured are a pair of pliers):
 
 ![Prepare pins push1](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/3.jpg)
@@ -41,6 +43,7 @@ Do the same for ALL pins. The 18x pin row will be hardest, you need to do it gen
 
 ![Do all pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/6.jpg)
 
+### Align board
 Line up the Pi on top of the SAIO board:
 
 ![Place Pi](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/7.jpg)
@@ -49,10 +52,12 @@ You should notice that the USB and SD solder lumps will automatically align up t
 
 ![Align Pi](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/8.jpg)
 
+### Solder USB
 With a soldering iron and pointed tip, make sure it is nice and hot. Then push the iron into the hole and make contact with the Pi on the other side. The iron tip should melt the solder that we already placed on the Pi and if you move your iron in a gently circle you should be able to get it to stick to the through holes. DO NOT apply force, if you twist and push hard you WILL break the solder holes:
 
 ![Solder USB](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/9.jpg)
 
+### Solder SD
 Repeat for the SD pins. These holes are slightly larger so should be easier to see. Don't worry about making it perfect, we will add some solder later on to make it perfect:
 
 ![Solder SD](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/10.jpg)
@@ -65,6 +70,7 @@ Once complete, it should look like the following:
 
 ![Solder done](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/12.jpg)
 
+### Prepare GPIO
 Using kapton tape (selotape, or electrical tape is NOT recommended as it will melt..) place on the BACK side of the board over ALL the holes:
 
 ![Kapton tape](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/13.jpg)
@@ -73,6 +79,7 @@ Using the 2pin headers, place them gently on both ends of the Pi GPIO connector 
 
 ![Align pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/14.jpg)
 
+### Solder GPIO
 By using the iron on the side, you need to solder the 2pin header to the Pi, this should look like the image below:
 
 ![Solder pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/15.jpg)
@@ -93,6 +100,7 @@ Repeat the same for the other end of the board. At this end also solder the '3.3
 
 ![Solder jumper](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/19.jpg)
 
+### First power on test
 TEST that the board powers up and on. By placing an SD in (with SAIO image set to TESTER mode), adding power to the SAIO (DO NOT POWER THE PI BY ITS USB PORTS!!), connecting HDMI (making sure to make the config.txt changes to enable HDMI), and then using some tweezers in the power switch (or installing the back board), you can turn the Pi on.
 
 Brief troubleshooting:
@@ -106,6 +114,7 @@ If all goes well it will boot into the TESTER mode and show some information on 
 
 ![Test connection 2](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/21.jpg)
 
+### Solder remaining GPIO
 Now we are ready to solder the remaining pins. Place ONE row of the 18pin header into the top of the Pi (don't forget the kapton tape behind) :
 
 ![Place many pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/22.jpg)
@@ -130,6 +139,7 @@ Apply solder to all pins for perfect connections:
 
 ![Solder all pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/27.jpg)
 
+### Boot test
 Edit the config.txt and put back into DPI mode, connect the LCD, and boot the Pi:
 
 ![Test boot LCD 1](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/28.jpg)
