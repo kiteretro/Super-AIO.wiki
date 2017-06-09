@@ -1,7 +1,7 @@
 # [WIKI HOME PAGE](https://github.com/geebles/Super-AIO/wiki)
 ## Getting Started
 * [Mode Button Shortcut Keys](https://github.com/geebles/Super-AIO/wiki/Mode-Button-Shortcut-Keys)
-* Running in 'TESTER' mode
+* [Running in 'TESTER' mode](https://github.com/geebles/Super-AIO/wiki/TESTER-Mode)
 * Change between HDMI/DPI output
 * LCD/power troubleshooting
 ## Software Setup
