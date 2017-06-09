@@ -17,7 +17,7 @@
 * SAIO v0.5e1
 * SAIO v0.6c
 ### Common
-* Button holes
+* [Button holes](https://github.com/geebles/Super-AIO/wiki/Button-holes)
 * USB power
 * LCD cutout
 * Power switch and mode button
