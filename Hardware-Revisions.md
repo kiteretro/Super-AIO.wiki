@@ -10,3 +10,11 @@ This version was the 'first batch order', and is identifiable by the version num
 This version is the 'second batch order' and is easy to identify by the white diagonal lines on the silkscreen.
 
 ![V0.6C](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/2.jpg)
+
+### Changes
+* Solder holes for Pi!
+* WIFI module no longer populated (Pi Zero W)
+* LCD reset built in pullup
+* Better solder jumpers
+* Second analog stick solder holes
+* Diagonal silkscreen
