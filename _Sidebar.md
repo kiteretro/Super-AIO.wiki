@@ -16,7 +16,7 @@
 ### Pi 3
 * SAIO v0.5e1
 * SAIO v0.6c
-### Hardware Building (common)
+### Common
 * Button holes
 * USB power
 * LCD cutout
