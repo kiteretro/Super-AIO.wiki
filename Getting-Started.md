@@ -48,6 +48,12 @@ The following list details all the tools used in this guide:
 
 Seriously, the kapton tape is a requirement! Without it you risk bridging the USB pads and that will be hard to fix!
 
+## Software Required
+The following software is required to complete this project:
+* RetroPie image (pre-made image available here: https://github.com/geebles/Super-AIO/releases) 
+* Win32DiskImager (to burn the .img to the SD card)
+* PuTTY (to ssh into the Pi)
+
 ## Skills Required
 The following skills will prove very useful for completing this project, so either practice them yourself (e.g. soldering on a breadboard to gain soldering practice) or make friends with the right people!
 
