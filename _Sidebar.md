@@ -9,7 +9,7 @@
 * Updating Arduino code
 ## [Hardware (PCBs)](https://github.com/geebles/Super-AIO/wiki/Hardware)
 * Hardware revisions
-## Build Guides
+## [Build Guides](https://github.com/geebles/Super-AIO/wiki/Build-Guides)
 ### Pi Zero
 * SAIO v0.5e1
 * [SAIO v0.6c](https://github.com/geebles/Super-AIO/wiki/Pi-Zero-SAIO-v0.6c)
