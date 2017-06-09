@@ -62,6 +62,7 @@ Repeat for the SD pins. These holes are slightly larger so should be easier to s
 
 ![Solder SD](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/10.jpg)
 
+### Finish USB and SD solder
 Now that all the solder lumps have been tried, go back and using a sharp angle on the iron, place it in the holes. Then feed the solder into the iron from the opposite angle slowly. You should see it melt and wick down the hole and make a great connection (see the 'DAT2' solder dome just below the iron tip) :
 
 ![Solder SD 2](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/11.jpg)
