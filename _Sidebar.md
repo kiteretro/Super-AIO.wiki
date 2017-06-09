@@ -20,7 +20,7 @@
 * [Button holes](https://github.com/geebles/Super-AIO/wiki/Button-holes)
 * USB power
 * [LCD cutout](https://github.com/geebles/Super-AIO/wiki/LCD-Cutout)
-  * LCD glue posts
+  * [LCD glue posts](https://github.com/geebles/Super-AIO/wiki/LCD-gluing-posts)
   * LCD HoolyHoo bracket
 * Power switch and mode button
 * Back buttons
