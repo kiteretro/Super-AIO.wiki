@@ -19,7 +19,7 @@
 ### Common
 * [Button holes](https://github.com/geebles/Super-AIO/wiki/Button-holes)
 * USB power
-* LCD cutout
+* [LCD cutout](https://github.com/geebles/Super-AIO/wiki/LCD-Cutout)
 * Power switch and mode button
 * Back buttons
 * Battery bay
