@@ -17,4 +17,5 @@ This version is the 'second batch order' and is easy to identify by the white di
 * LCD reset built in pullup
 * Better solder jumpers
 * Second analog stick solder holes
+* Extra C1 and C2 buttons for 6 face buttons
 * Diagonal silkscreen
