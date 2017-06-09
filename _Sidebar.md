@@ -3,7 +3,7 @@
 * [Mode Button Shortcut Keys](https://github.com/geebles/Super-AIO/wiki/Mode-Button-Shortcut-Keys)
 ## Software Setup
 ## Hardware
-### Revisions
+### [Revisions](https://github.com/geebles/Super-AIO/wiki/Hardware-Revisions)
 ## Build Guides
 ### SAIO v0.5e1
 * Pi Zero
