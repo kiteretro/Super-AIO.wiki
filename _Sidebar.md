@@ -5,6 +5,8 @@
 * [Change between HDMI/DPI output](https://github.com/geebles/Super-AIO/wiki/HDMI-DPI-Switch)
 * [LCD/power troubleshooting](https://github.com/geebles/Super-AIO/wiki/Troubleshooting)
 ## Software Setup
+* Flashing software on to Pi
+* Updating Arduino code
 ## Hardware
 * [Hardware Revisions](https://github.com/geebles/Super-AIO/wiki/Hardware-Revisions)
 ## Build Guides
