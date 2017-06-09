@@ -5,8 +5,17 @@
 ## Hardware
 * [Hardware Revisions](https://github.com/geebles/Super-AIO/wiki/Hardware-Revisions)
 ## Build Guides
-### SAIO v0.5e1
-* Pi Zero
-* Pi 3
-### SAIO v0.6c
-* Pi Zero
+### Pi Zero
+* SAIO v0.5e1
+* SAIO v0.6c
+### Pi 3
+* SAIO v0.5e1
+* SAIO v0.6c
+### Hardware Building (common)
+* Button holes
+* USB power
+* LCD cutout
+* Power switch and mode button
+* Back buttons
+* Battery bay
+* Joysticks
