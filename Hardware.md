@@ -1,4 +1,4 @@
-# Hardware Revisions
+# Hardware Versions
 The SAIO at the time of writing has two major revisions:
 
 ## V0.5E1
