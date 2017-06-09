@@ -8,3 +8,5 @@
 ### SAIO v0.5e1
 * Pi Zero
 * Pi 3
+### SAIO v0.6c
+* Pi Zero
