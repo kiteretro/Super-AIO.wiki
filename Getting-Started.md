@@ -9,12 +9,12 @@ The guide will be broken down into a number of sections. It is important that yo
 ## Hardware get
 The following list details all the parts used in this guide:
 * Kite’s SUPER AIO board.
-** This includes the LCD, back board, cables, USB port, tactile button, power switch, LEDs.
+* * This includes the LCD, back board, cables, USB port, tactile button, power switch, LEDs.
 * Plastic console case including screws and power switch plastic.
 * Additional X Y buttons for case.
 * Additional button membranes for case (the rubber bits).
 * Button wells.
-** 3D printed or from SNES controller.
+* * 3D printed or from SNES controller.
 * Back buttons.
 * 2000-3000mAh LiPo battery.
 * 30/32mm speaker 4 or 8 ohm (thinner the better).
