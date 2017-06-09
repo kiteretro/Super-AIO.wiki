@@ -79,8 +79,8 @@ The following steps are a generalised overview on the steps required and their a
       * Cut posts as low as possible. 
       * Cut out approx. screen area.
       * Use knife to trim and neaten up screen area.
-  * Fit LCD:
-    * Tack screen in place (don’t glue too much just yet!).
+    * Fit LCD:
+      * Tack screen in place (don’t glue too much just yet!).
 3. Test electronics:
     * Test fit main board in to front half of case.
     * Test all electronics again.
