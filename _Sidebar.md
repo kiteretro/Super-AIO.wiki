@@ -7,7 +7,7 @@
 ## Software Setup
 * Flashing software onto Pi
 * Updating Arduino code
-## [Hardware](https://github.com/geebles/Super-AIO/wiki/Hardware)
+## [Hardware (PCBs)](https://github.com/geebles/Super-AIO/wiki/Hardware)
 * Hardware revisions
 ## Build Guides
 ### Pi Zero
