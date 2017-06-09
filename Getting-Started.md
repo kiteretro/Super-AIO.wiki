@@ -64,46 +64,46 @@ The following skills will prove very useful for completing this project, so eith
 The following steps are a generalised overview on the steps required and their approximate order. You can do them in whatever order you like but it is key to stress on testing often, especially with the electronic components! You don’t want to have it all closed up and then it not turn on.. so test test test!
 
 1. Test electronics:
-a. Solder mode button and switch to 4pin cable.
-b. Solder USB port to back board.
-c. Solder Pi Zero to main board.
-d. Test Pi booting/Buttons/Audio/WiFi/etc.
-e. Solder LEDs.
+    * Solder mode button and switch to 4pin cable.
+    * Solder USB port to back board.
+    * Solder Pi Zero to main board.
+    * Test Pi booting/Buttons/Audio/WiFi/etc.
+    * Solder LEDs.
 2. Prepare front half of case:
-a. Drill button holes.
-b. Glue button wells.
-c. Drill LED holes and fill with glue.
-d. Cut USB port hole.
-e. Fit speaker.
-f. Cut LCD hole.
-i. Cut posts as low as possible. 
-ii. Cut out approx. screen area.
-iii. Use knife to trim and neaten up screen area.
-g. Fit LCD:
-i. Tack screen in place (don’t glue too much just yet!).
+    * Drill button holes.
+    * Glue button wells.
+    * Drill LED holes and fill with glue.
+    * Cut USB port hole.
+    * Fit speaker.
+    * Cut LCD hole.
+      * Cut posts as low as possible. 
+      * Cut out approx. screen area.
+      * Use knife to trim and neaten up screen area.
+  * Fit LCD:
+    * Tack screen in place (don’t glue too much just yet!).
 3. Test electronics:
-a. Test fit main board in to front half of case.
-b. Test all electronics again.
+    * Test fit main board in to front half of case.
+    * Test all electronics again.
 4. Finish front half of case:
-a. Glue mounting posts.
-i. Check for fitment on EVERY post, one by one.
-b. Glue screen firmly.
+    * Glue mounting posts.
+      * Check for fitment on EVERY post, one by one.
+    * Glue screen firmly.
 5. Prepare back half of case:
-a. Cut out battery bay.
-b. Cut out L and R button holes.
-c. Fit power switch.
-d. Fit mode button.
-e. Fit back board.
-f. Test fitment of front half of case.
+    * Cut out battery bay.
+    * Cut out L and R button holes.
+    * Fit power switch.
+    * Fit mode button.
+    * Fit back board.
+    * Test fitment of front half of case.
 6. Prepare battery bay door (optional):
-a. Cut tab.
-b. Glue magnets.
+    * Cut tab.
+    * Glue magnets.
 7. Finalise:
-a. Test fit battery placement.
-b. Plan wire placement.
-c. Slowly close case.
-d. Test all functionality.
-e. Stick screen border.
-f. Screw case closed.
+    * Test fit battery placement.
+    * Plan wire placement.
+    * Slowly close case.
+    * Test all functionality.
+    * Stick screen border.
+    * Screw case closed.
 
 The table of contents at the start of this document contains more detail on the actual order of steps. The above list has been simplified.
