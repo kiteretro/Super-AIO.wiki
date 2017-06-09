@@ -13,5 +13,4 @@ An LCD issue is either a soldering issue, or a ribbon cable seating issue. Make 
 
 ![Pinouts](http://i.imgur.com/7w2X7O2.png)
 
-The PINK ones are the most important, if you have done these then the screen will show you 'something' .. when the TESTER image loads up, the TOP 3 COLOUR BARS should show RED, GREEN, and BLUE .. if any of them don't look like a smooth transition, then that is the colour area that needs fixing! You can see the image above for which pin d
-oes which colour, and re-work those.
+The PINK ones are the most important, if you have done these then the screen will show you 'something' .. when the TESTER image loads up, the TOP 3 COLOUR BARS should show RED, GREEN, and BLUE .. if any of them don't look like a smooth transition, then that is the colour area that needs fixing! You can see the image above for which pin does which colour, and re-work those.
