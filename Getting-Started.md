@@ -9,12 +9,12 @@ The guide will be broken down into a number of sections. It is important that yo
 ## Hardware get
 The following list details all the parts used in this guide:
 * Kite’s SUPER AIO board.
-* * This includes the LCD, back board, cables, USB port, tactile button, power switch, LEDs.
+  * This includes the LCD, back board, cables, USB port, tactile button, power switch, LEDs.
 * Plastic console case including screws and power switch plastic.
 * Additional X Y buttons for case.
 * Additional button membranes for case (the rubber bits).
 * Button wells.
-* * 3D printed or from SNES controller.
+  * 3D printed or from SNES controller.
 * Back buttons.
 * 2000-3000mAh LiPo battery.
 * 30/32mm speaker 4 or 8 ohm (thinner the better).
@@ -23,3 +23,87 @@ The following list details all the parts used in this guide:
 * Screen surround.
 * (optional) Micro magnets (3x1mm).
 * (optional) M2 Bolt (~20mm) + Nuts (2x).
+
+## Tools Required
+The following list details all the tools used in this guide:
+* Adjustable temperature soldering iron.
+* Quality solder.
+  * 63/37 or 60/40 with flux.
+* Flux pen.
+* Rotary cutting tool with cutting disk.
+* Hot glue gun.
+* Scalpel.
+* Utility knife (e.g. Stanley knife).
+* Needle nosed tweezers.
+* Needle nosed pliers + flat pliers.
+* Sandpaper.
+* Assorted small files.
+* Small magnetic screwdriver.
+* Step drill bit (3-12mm). MUST contain an ‘11mm’ layer.
+* Conductive fabric tape.
+* Kapton tape.
+* Kapton tape.
+* Kapton tape.
+* Kapton tape.
+
+Seriously, the kapton tape is a requirement! Without it you risk bridging the USB pads and that will be hard to fix!
+
+## Skills Required
+The following skills will prove very useful for completing this project, so either practice them yourself (e.g. soldering on a breadboard to gain soldering practice) or make friends with the right people!
+
+* Soldering
+  * The key to success is an adjustable temp iron and good solder. From experience any solder from a generic hardware shop will lead to disappointment. See tools list above for recommendations. There isn’t too much soldering required here, but it can be tricky. USE HIGH QUALITY SOLDER NOT FROM A SHOP!! Solder makes all the difference. Use an adjustable temp iron. 250-270 degrees C is my ideal, do not go any higher.
+
+* Cutting and carving
+  * The plastic cases are very soft, and using a sharp knife to ‘carve’ or ‘plane’ the plastic smooth or to shape makes for a much better finish (a rotary cutting tool will melt everything, but is useful for removing big chunks, and files/sanding will leave a rough finish).
+  * You need to be VERY careful if you are new to this, blades are sharp and if used with force they can slip and really hurt you.
+* Gluing
+  * Handling hot glue is an art, in this guide we will glue on the mounting posts. Getting a solid hold is key to keeping everything together! Tips are given during this step in the guide.
+
+## Build Steps Overview
+The following steps are a generalised overview on the steps required and their approximate order. You can do them in whatever order you like but it is key to stress on testing often, especially with the electronic components! You don’t want to have it all closed up and then it not turn on.. so test test test!
+
+1. Test electronics:
+a. Solder mode button and switch to 4pin cable.
+b. Solder USB port to back board.
+c. Solder Pi Zero to main board.
+d. Test Pi booting/Buttons/Audio/WiFi/etc.
+e. Solder LEDs.
+2. Prepare front half of case:
+a. Drill button holes.
+b. Glue button wells.
+c. Drill LED holes and fill with glue.
+d. Cut USB port hole.
+e. Fit speaker.
+f. Cut LCD hole.
+i. Cut posts as low as possible. 
+ii. Cut out approx. screen area.
+iii. Use knife to trim and neaten up screen area.
+g. Fit LCD:
+i. Tack screen in place (don’t glue too much just yet!).
+3. Test electronics:
+a. Test fit main board in to front half of case.
+b. Test all electronics again.
+4. Finish front half of case:
+a. Glue mounting posts.
+i. Check for fitment on EVERY post, one by one.
+b. Glue screen firmly.
+5. Prepare back half of case:
+a. Cut out battery bay.
+b. Cut out L and R button holes.
+c. Fit power switch.
+d. Fit mode button.
+e. Fit back board.
+f. Test fitment of front half of case.
+6. Prepare battery bay door (optional):
+a. Cut tab.
+b. Glue magnets.
+7. Finalise:
+a. Test fit battery placement.
+b. Plan wire placement.
+c. Slowly close case.
+d. Test all functionality.
+e. Stick screen border.
+f. Screw case closed.
+
+The table of contents at the start of this document contains more detail on the actual order of steps. The above list has been simplified.
