@@ -8,7 +8,7 @@ This LCD and adapter is compatible with ALL versions on the SAIO with the follow
 
 * V0.5E1 - LCD won't be super bright, need to solder a resistor to increase brightness
 * V0.6C - LCD won't be super bright, need to solder a resistor to increase brightness
-* > NEXT VERSION - Solder jumper will enable brighter LCD
+* NEXT VERSION - Solder jumper will enable brighter LCD
 
 ## Building
 ### Preparing case for LCD
