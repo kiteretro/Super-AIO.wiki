@@ -1,6 +1,8 @@
 # LCD 640x480
 Fitting this LCD is not as simple as the normal 320x240 one due to it being slightly wider than the case and also the one edge of the LCD is quite thick. You do not have to follow all these steps of make the modifications if you don't want to, however you may see some of the metal/black stuff through the LCD cutout. These steps are mainly to try and reduce that, but it's not that easy..
 
+Here is a video of it in action: https://youtu.be/2dObgpBAJpc
+
 ## Building
 ### Preparing case for LCD
 Do the screen surround cut out as per normal steps in guide. It is a good idea to use a black marker to run on the inside edge of the cutout so when viewed at an angle you can't see the grey plastic.
