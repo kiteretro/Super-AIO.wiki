@@ -3,6 +3,13 @@ Fitting this LCD is not as simple as the normal 320x240 one due to it being slig
 
 Here is a video of it in action: https://youtu.be/2dObgpBAJpc
 
+## SAIO Board Compatibility
+This LCD and adapter is compatible with ALL versions on the SAIO with the following notes:
+
+* V0.5E1 - LCD won't be super bright, need to solder a resistor to increase brightness
+* V0.6C - LCD won't be super bright, need to solder a resistor to increase brightness
+* > NEXT VERSION - Solder jumper will enable brighter LCD
+
 ## Building
 ### Preparing case for LCD
 Do the screen surround cut out as per normal steps in guide. It is a good idea to use a black marker to run on the inside edge of the cutout so when viewed at an angle you can't see the grey plastic.
