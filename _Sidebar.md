@@ -26,3 +26,4 @@
 * Back buttons
 * Battery bay
 * Joysticks
+### [640x480 LCD](https://github.com/geebles/Super-AIO/wiki/640x480-LCD-Build-Notes)
