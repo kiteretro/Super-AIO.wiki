@@ -21,7 +21,7 @@
 * [USB power](https://github.com/geebles/Super-AIO/wiki/USB-Power-Port)
 * [LCD cutout](https://github.com/geebles/Super-AIO/wiki/LCD-Cutout)
   * [LCD glue posts](https://github.com/geebles/Super-AIO/wiki/LCD-gluing-posts)
-  * LCD HoolyHoo bracket
+  * [LCD HoolyHoo bracket](https://github.com/geebles/Super-AIO/wiki/LCD-HoolyHoo-Adapter)
 * Power switch and mode button
 * Back buttons
 * Battery bay
