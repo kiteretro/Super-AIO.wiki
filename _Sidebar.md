@@ -18,7 +18,7 @@
 * SAIO v0.6c
 ### Common
 * [Button holes](https://github.com/geebles/Super-AIO/wiki/Button-holes)
-* USB power
+* [USB power](https://github.com/geebles/Super-AIO/wiki/USB-Power-Port)
 * [LCD cutout](https://github.com/geebles/Super-AIO/wiki/LCD-Cutout)
   * [LCD glue posts](https://github.com/geebles/Super-AIO/wiki/LCD-gluing-posts)
   * LCD HoolyHoo bracket
