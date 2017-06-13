@@ -1,9 +1,10 @@
 # [WIKI HOME PAGE](https://github.com/geebles/Super-AIO/wiki)
 ## [Getting Started](https://github.com/geebles/Super-AIO/wiki/Getting-Started)
-* [Mode Button Shortcut Keys](https://github.com/geebles/Super-AIO/wiki/Mode-Button-Shortcut-Keys)
+* Putting the software onto an SD card
 * [Running in 'TESTER' mode](https://github.com/geebles/Super-AIO/wiki/TESTER-Mode)
 * [Change between HDMI/DPI output](https://github.com/geebles/Super-AIO/wiki/HDMI-DPI-Switch)
 * [LCD/power troubleshooting](https://github.com/geebles/Super-AIO/wiki/Troubleshooting)
+* [Mode Button Shortcut Keys](https://github.com/geebles/Super-AIO/wiki/Mode-Button-Shortcut-Keys)
 ## Software Setup
 * Flashing software onto Pi
 * Updating Arduino code
