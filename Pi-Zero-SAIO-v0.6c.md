@@ -78,7 +78,9 @@ Using kapton tape (selotape, or electrical tape is NOT recommended as it will me
 
 ![Kapton tape](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/13.jpg)
 
-Using the 2pin headers, place them gently on both ends of the Pi GPIO connector so that they touch the kapton tape on the other side. **IDEALLY** you want the pins to poke through the other side by 0.5-1mm. In the images below I have them flush, it would make it easier to have them protrude slightly :
+Using the 2pin headers, place them gently on both ends of the Pi GPIO connector so that they touch the kapton tape on the other side.
+
+**IDEALLY** you want the pins to poke through the other side by 0.5-1mm. In the images below I have them flush, it would make it easier to have them protrude slightly :
 
 ![Align pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/14.jpg)
 
