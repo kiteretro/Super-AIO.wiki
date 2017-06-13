@@ -1,8 +1,10 @@
 # [WIKI HOME PAGE](https://github.com/geebles/Super-AIO/wiki)
 ## [Getting Started](https://github.com/geebles/Super-AIO/wiki/Getting-Started)
 * Putting the software onto an SD card
+* How to build - A step by step
 * [Running in 'TESTER' mode](https://github.com/geebles/Super-AIO/wiki/TESTER-Mode)
 * [Change between HDMI/DPI output](https://github.com/geebles/Super-AIO/wiki/HDMI-DPI-Switch)
+## Troubleshooting
 * [LCD/power troubleshooting](https://github.com/geebles/Super-AIO/wiki/Troubleshooting)
 * [Mode Button Shortcut Keys](https://github.com/geebles/Super-AIO/wiki/Mode-Button-Shortcut-Keys)
 ## Software Setup
@@ -23,9 +25,13 @@
 * [LCD cutout](https://github.com/geebles/Super-AIO/wiki/LCD-Cutout)
   * [LCD glue posts](https://github.com/geebles/Super-AIO/wiki/LCD-gluing-posts)
   * [LCD HoolyHoo bracket](https://github.com/geebles/Super-AIO/wiki/LCD-HoolyHoo-Adapter)
+* Back board
 * [Power switch and mode button](https://github.com/geebles/Super-AIO/wiki/Power-Switch-and-MODE-Button)
 * Back buttons
+* LEDs
 * Battery bay
+* Speaker
 * Joysticks
+* Closing the case
 ### 640x480 LCD
 * [How to fit](https://github.com/geebles/Super-AIO/wiki/640x480-LCD-Build-Notes)
