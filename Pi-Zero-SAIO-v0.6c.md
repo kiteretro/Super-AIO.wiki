@@ -3,6 +3,8 @@ This page details the steps IN ADDITION to the 'common' steps that are specific 
 
 The through hole pins cannot be used in a standard way, because the Pi must be flush to the SAIO board (for the USB and SD pads to connect, as these are the only SMD mounted parts of the Pi).
 
+![Included bits](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/3.jpg)
+
 ## General build overview
 * Solder and test board (this page)
 * Solder back board and power switch
