@@ -108,7 +108,7 @@ Repeat the same for the other end of the board. At this end also solder the '3.3
 ![Solder jumper](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/19.jpg)
 
 ### First power on test
-TEST that the board powers up and on. By placing an SD in (with SAIO image set to TESTER mode), adding power to the SAIO (DO NOT POWER THE PI BY ITS USB PORTS!!), connecting HDMI (making sure to make the config.txt changes to enable HDMI), and then using some tweezers in the power switch (or installing the back board), you can turn the Pi on.
+TEST that the board powers up and on. By placing an SD in (with SAIO image set to TESTER mode), adding power to the SAIO (DO NOT POWER THE PI BY ITS USB PORTS!!), connecting HDMI (making sure to make the config.txt changes to enable HDMI, click [HERE](https://github.com/geebles/Super-AIO/wiki/HDMI-DPI-Switch) for how to), and then using some tweezers in the power switch (or installing the back board), you can turn the Pi on.
 
 Brief troubleshooting:
 * No HDMI - Did you edit the config.txt on the SD?
@@ -147,7 +147,7 @@ Apply solder to all pins for perfect connections:
 ![Solder all pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/27.jpg)
 
 ### Boot test
-Edit the config.txt and put back into DPI mode, connect the LCD, and boot the Pi:
+Edit the config.txt and put back into DPI mode, connect the LCD, and boot the Pi (click [HERE](https://github.com/geebles/Super-AIO/wiki/HDMI-DPI-Switch) for how to):
 
 ![Test boot LCD 1](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/28.jpg)
 
