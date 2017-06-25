@@ -15,6 +15,8 @@ This is most likely a bad connection on either of these two pins:
 
 ![Power related pins](http://i.imgur.com/epP7jrB.png)
 
+Additional things to check are the LED 'PI_STS' (green) will be ON when the Pi is on, and the LED 'RUN' (blue) will be ON when the power switch is on. As long as those LEDs are working and you have confirmed solder is ok it should work correctly.
+
 ## Testing USB on a PC
 On the top side of the board there is a 4pin connector called 'PIUSB'. This is the USB HUB INPUT connector, and if you have soldered your Pi to the board it will now connect the USB HUB to the Pi.. before you solder the Pi, what you can do is solder a 4pin connector to a MALE USB PLUG and plug it in to your PC. When the SAIO power switch is ON, your PC will detect a USB HUB + Arduino + USB AUDIO + USB WIFI. It means you can test everything out with your PC before soldering (FYI this is how USB is tested on boards before shipping).
 
