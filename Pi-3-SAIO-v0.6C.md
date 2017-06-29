@@ -59,12 +59,6 @@ A lot of these steps will be identical for other versions of the board! And a nu
 
 ![](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/PI3/PI3ADAPTER/8.jpg)
 
-## Testing the Pi3 with HDMI only
-
-![](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/PI3/PITEST/1.jpg)
-
-![](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/PI3/PITEST/2.jpg)
-
 ## Fitting the Pi3
 
 ![](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/PI3/PIFIT/1.jpg)
@@ -96,6 +90,12 @@ A lot of these steps will be identical for other versions of the board! And a nu
 ![](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/PI3/PIFIT/14.jpg)
 
 ![](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/PI3/PIFIT/15.jpg)
+
+## Testing the Pi3 with HDMI only
+
+![](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/PI3/PITEST/1.jpg)
+
+![](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/PI3/PITEST/2.jpg)
 
 ## (Optional) Fit a USB to SD adapter
 
