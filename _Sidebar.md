@@ -15,7 +15,7 @@
 ### Pi Zero
 * [SAIO v0.6c](https://github.com/geebles/Super-AIO/wiki/Pi-Zero-SAIO-v0.6c)
 ### Pi 3
-* SAIO v0.6c
+* [SAIO v0.6c](https://github.com/geebles/Super-AIO/wiki/Pi-3-SAIO-v0.6C)
 ### Common
 * [Button holes cutout](https://github.com/geebles/Super-AIO/wiki/Button-holes)
 * [USB power cutout](https://github.com/geebles/Super-AIO/wiki/USB-Power-Port)
