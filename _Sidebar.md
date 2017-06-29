@@ -27,7 +27,7 @@
   * [LCD HoolyHoo bracket](https://github.com/geebles/Super-AIO/wiki/LCD-HoolyHoo-Adapter)
 * [Back board](https://github.com/geebles/Super-AIO/wiki/Soldering-up-the-Back-Board)
 * [Power switch and mode button](https://github.com/geebles/Super-AIO/wiki/Power-Switch-and-MODE-Button)
-* Back buttons
+* [Back buttons](https://github.com/geebles/Super-AIO/wiki/Back-Buttons)
 * LEDs
 * Battery bay
 * Speaker
