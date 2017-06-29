@@ -30,7 +30,7 @@
 * [Back buttons](https://github.com/geebles/Super-AIO/wiki/Back-Buttons)
 * LEDs
 * [Battery bay](https://github.com/geebles/Super-AIO/wiki/Remove-Battery-Bay)
-* Speaker
+* [Speaker](https://github.com/geebles/Super-AIO/wiki/Speaker-Fitting)
 * Joysticks
 * Closing the case
 ### 640x480 LCD
