@@ -29,7 +29,7 @@
 * [Power switch and mode button](https://github.com/geebles/Super-AIO/wiki/Power-Switch-and-MODE-Button)
 * [Back buttons](https://github.com/geebles/Super-AIO/wiki/Back-Buttons)
 * LEDs
-* Battery bay
+* [Battery bay](https://github.com/geebles/Super-AIO/wiki/Remove-Battery-Bay)
 * Speaker
 * Joysticks
 * Closing the case
