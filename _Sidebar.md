@@ -25,7 +25,7 @@
 * [LCD cutout](https://github.com/geebles/Super-AIO/wiki/LCD-Cutout)
   * [LCD glue posts](https://github.com/geebles/Super-AIO/wiki/LCD-gluing-posts)
   * [LCD HoolyHoo bracket](https://github.com/geebles/Super-AIO/wiki/LCD-HoolyHoo-Adapter)
-* Back board
+* [Back board](https://github.com/geebles/Super-AIO/wiki/Soldering-up-the-Back-Board)
 * [Power switch and mode button](https://github.com/geebles/Super-AIO/wiki/Power-Switch-and-MODE-Button)
 * Back buttons
 * LEDs
