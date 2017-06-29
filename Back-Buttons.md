@@ -1,4 +1,4 @@
-# GBO_BACKBUTTONS
+# BACKBUTTONS
 How to install the back buttons into the case.
 
 ## Drilling and fitting the back buttons
