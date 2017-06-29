@@ -31,6 +31,6 @@
 * [Battery bay cutout](https://github.com/geebles/Super-AIO/wiki/Remove-Battery-Bay)
 * [Speaker fitting](https://github.com/geebles/Super-AIO/wiki/Speaker-Fitting)
 * Joystick fitting
-* Closing up the case
+* [Closing up the case](https://github.com/geebles/Super-AIO/wiki/Closing-Up)
 ### 640x480 LCD
 * [How to fit](https://github.com/geebles/Super-AIO/wiki/640x480-LCD-Build-Notes)
