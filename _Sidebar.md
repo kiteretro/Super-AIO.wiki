@@ -20,18 +20,17 @@
 * SAIO v0.5e1
 * SAIO v0.6c
 ### Common
-* [Button holes](https://github.com/geebles/Super-AIO/wiki/Button-holes)
-* [USB power](https://github.com/geebles/Super-AIO/wiki/USB-Power-Port)
+* [Button holes cutout](https://github.com/geebles/Super-AIO/wiki/Button-holes)
+* [USB power cutout](https://github.com/geebles/Super-AIO/wiki/USB-Power-Port)
 * [LCD cutout](https://github.com/geebles/Super-AIO/wiki/LCD-Cutout)
   * [LCD glue posts](https://github.com/geebles/Super-AIO/wiki/LCD-gluing-posts)
   * [LCD HoolyHoo bracket](https://github.com/geebles/Super-AIO/wiki/LCD-HoolyHoo-Adapter)
-* [Back board](https://github.com/geebles/Super-AIO/wiki/Soldering-up-the-Back-Board)
-* [Power switch and mode button](https://github.com/geebles/Super-AIO/wiki/Power-Switch-and-MODE-Button)
-* [Back buttons](https://github.com/geebles/Super-AIO/wiki/Back-Buttons)
-* LEDs
-* [Battery bay](https://github.com/geebles/Super-AIO/wiki/Remove-Battery-Bay)
-* [Speaker](https://github.com/geebles/Super-AIO/wiki/Speaker-Fitting)
-* Joysticks
-* Closing the case
+* [Back board solder](https://github.com/geebles/Super-AIO/wiki/Soldering-up-the-Back-Board)
+* [Power switch and mode button solder](https://github.com/geebles/Super-AIO/wiki/Power-Switch-and-MODE-Button)
+* [Back buttons cutout](https://github.com/geebles/Super-AIO/wiki/Back-Buttons)
+* [Battery bay cutout](https://github.com/geebles/Super-AIO/wiki/Remove-Battery-Bay)
+* [Speaker fitting](https://github.com/geebles/Super-AIO/wiki/Speaker-Fitting)
+* Joystick fitting
+* Closing up the case
 ### 640x480 LCD
 * [How to fit](https://github.com/geebles/Super-AIO/wiki/640x480-LCD-Build-Notes)
