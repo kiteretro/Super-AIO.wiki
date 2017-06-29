@@ -11,13 +11,10 @@
 * Flashing software onto Pi
 * Updating Arduino code
 ## [Hardware (PCBs)](https://github.com/geebles/Super-AIO/wiki/Hardware)
-* Hardware revisions
 ## [Build Guides](https://github.com/geebles/Super-AIO/wiki/Build-Guides)
 ### Pi Zero
-* SAIO v0.5e1
 * [SAIO v0.6c](https://github.com/geebles/Super-AIO/wiki/Pi-Zero-SAIO-v0.6c)
 ### Pi 3
-* SAIO v0.5e1
 * SAIO v0.6c
 ### Common
 * [Button holes cutout](https://github.com/geebles/Super-AIO/wiki/Button-holes)
