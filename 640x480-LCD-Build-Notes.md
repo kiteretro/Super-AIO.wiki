@@ -12,6 +12,18 @@ This LCD and adapter is compatible with ALL versions on the SAIO with the follow
 * V0.6C - LCD won't be super bright, need to solder a resistor to increase brightness
 * NEXT VERSION - Solder jumper will enable brighter LCD
 
+## Software Setup
+This LCD isn't quite plug and play, the Arduino needs to be updated and also the Pi config.txt needs updating too.
+
+1. Download the latest arduino code (clone [this](https://github.com/geebles/Super-AIO) and go to `source/SAIO_Arduino/SAIO_v2a`).
+2. In the 'config.h' tab, remove the `//` in front of the line `//#define LCD640 //Custom 640x480 LCD support` so that it looks like `#define LCD640 //Custom 640x480 LCD support`. Also don't forget to do the same to the `HARDWARE` line above to make sure you have selected the right board type.
+3. Click upload.
+4. Burn the pre-made .img to an SD card
+5. Insert SD card and edit `config.txt` with NOTEPAD++ (Do not use the normal 'notepad' application)
+6. Uncomment (remove the `#`s) the 640x480 LCD section, and comment (add the `#`s) to the 320x240 section so that it looks like:
+![Enable 640x480](https://i.imgur.com/ZtFb5vZ.png)
+7. Plug in adapter and boot! Reverse step #6 to enable the 320x240 LCD
+
 ## Building
 ### Preparing case for LCD
 Do the screen surround cut out as per normal steps in guide. It is a good idea to use a black marker to run on the inside edge of the cutout so when viewed at an angle you can't see the grey plastic.
@@ -61,6 +73,8 @@ Trim the metal shell with a cutting disk. you could choose to not put the metal 
 Connect up the adapter. When it goes inside the case it will be folded as shown in the image below:
 
 ![Adapter placement](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/PRODUCTS/LCD_640x480/10.jpg)
+
+It is a good idea to cover the back of the LCD and ALSO the adapter in kapton tape to prevent shorting.
 
 If the trimmings have been done as per the previous steps, you should have a edge-less LCD viewing area as shown below:
 
