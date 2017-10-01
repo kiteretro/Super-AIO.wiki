@@ -12,6 +12,14 @@ This LCD and adapter is compatible with ALL versions on the SAIO with the follow
 * V0.6C - LCD won't be super bright, need to solder a resistor to increase brightness
 * NEXT VERSION - Solder jumper will enable brighter LCD
 
+## Hardware Setup
+### V0.5E1 and V0.6C
+Solder the included resistor here:
+![Solder resistor](https://i.imgur.com/K6q48uO.png)
+### V0.6C1
+Solder the SOLDER JUMPER here:
+![Solder jumper](https://i.imgur.com/wq4Q8wQ.png)
+
 ## Software Setup
 This LCD isn't quite plug and play, the Arduino needs to be updated and also the Pi config.txt needs updating too.
 
