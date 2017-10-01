@@ -9,7 +9,7 @@
 * [Mode Button Shortcut Keys](https://github.com/geebles/Super-AIO/wiki/Mode-Button-Shortcut-Keys)
 ## Software Setup
 * Flashing software onto Pi
-* Updating Arduino code
+* [Updating Arduino code](https://github.com/geebles/Super-AIO/wiki/Updating-Arduino-Code)
 ## [Hardware (PCBs)](https://github.com/geebles/Super-AIO/wiki/Hardware)
 ## [Build Guides](https://github.com/geebles/Super-AIO/wiki/Build-Guides)
 ### Pi Zero
