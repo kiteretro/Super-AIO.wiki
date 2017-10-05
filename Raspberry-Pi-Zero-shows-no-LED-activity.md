@@ -19,7 +19,7 @@ Do this for the 6 holes.
 
 Once done, try to boot the SD card from the SAIO but still with the official Retropie image, still with de-soldered 3.3V jumper, still with the HDMI plugged.
 
-If it boots (you have the green LED on the Pi acting), then your problem is solved.
+If it boots (you have the green LED on the Pi acting), then your problem is solved. If it's still not booting, then, rework again your soldering until it boots the way described just above.
 
 Re-solder the 3.3V jumper, take off the HDMI, burn the SAIO image, power the SAIO and not the Pi with the micro USB cable. 
 Once again, be careful, do not power the SAIO if the 3.3V jumper is not soldered.
