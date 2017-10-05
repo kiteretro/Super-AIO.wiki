@@ -10,24 +10,19 @@ The code provided in the SAIO's image contains all the necessary stuff to make t
 >![Pinouts](https://i.imgur.com/hN9S8Gil.jpg)
 
 - Here is where you must solder those two components
-
-![Pinouts](https://i.imgur.com/EPnSSBIl.jpg)
+>![Pinouts](https://i.imgur.com/EPnSSBIl.jpg)
 
 - The same place on the board
-
-![Pinouts](https://i.imgur.com/bAMoHUDl.jpg)
+>![Pinouts](https://i.imgur.com/bAMoHUDl.jpg)
 
 - Blank test fitting the components to their place
-
-![Pinouts](https://i.imgur.com/hXPXtnLl.jpg)
+>![Pinouts](https://i.imgur.com/hXPXtnLl.jpg)
 
 - The components once soldered
-
-![Pinouts](https://i.imgur.com/xGiXpTyl.jpg)
+>![Pinouts](https://i.imgur.com/xGiXpTyl.jpg)
 
 - Power on the board, the fan should immediately spin, otherwise, rework your solders
-
-![Pinouts](https://i.imgur.com/UyKOmhol.jpg)
+>![Pinouts](https://i.imgur.com/UyKOmhol.jpg)
 
 
 ***
