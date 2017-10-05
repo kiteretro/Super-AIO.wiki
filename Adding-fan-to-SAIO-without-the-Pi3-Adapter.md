@@ -25,7 +25,7 @@ The code provided in the SAIO's image contains all the necessary stuff to make t
 
 ![Pinouts](https://i.imgur.com/xGiXpTyl.jpg)
 
-- Power on the board, the fan should immediately spin, otherwise, rework you solders
+- Power on the board, the fan should immediately spin, otherwise, rework your solders
 
 ![Pinouts](https://i.imgur.com/UyKOmhol.jpg)
 
