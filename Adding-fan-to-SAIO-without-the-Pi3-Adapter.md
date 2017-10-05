@@ -7,7 +7,7 @@ If for any reason you need to add a fan to your build, here is the how to.
 The code provided in the SAIO's image contains all the necessary stuff to make the fan work.
 
 - First of all, you need to buy a PFET IRLML6402 and a SMD 0402 resistor with a value between 10k and 100kOhm.
-![Pinouts](https://i.imgur.com/hN9S8Gil.jpg)
+>![Pinouts](https://i.imgur.com/hN9S8Gil.jpg)
 
 - Here is where you must solder those two components
 
