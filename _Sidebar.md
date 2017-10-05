@@ -7,6 +7,7 @@
 ## Troubleshooting
 * [LCD/power troubleshooting](https://github.com/geebles/Super-AIO/wiki/Troubleshooting)
 * [Mode Button Shortcut Keys](https://github.com/geebles/Super-AIO/wiki/Mode-Button-Shortcut-Keys)
+* [Raspberry Pi Zero shows no LED activity](https://github.com/geebles/Super-AIO/wiki/Raspberry-Pi-Zero-shows-no-LED-activity)
 ## Software Setup
 * Flashing software onto Pi
 * [Updating Arduino code](https://github.com/geebles/Super-AIO/wiki/Updating-Arduino-Code)
