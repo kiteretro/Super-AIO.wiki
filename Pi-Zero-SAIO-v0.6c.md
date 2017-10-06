@@ -130,21 +130,21 @@ Solder all the pins:
 
 ![Solder many pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/23.jpg)
 
+Flip the board over and remove the kapton tape: _(NOTE: Picture shows both rows of pins, you should do it ONE ROW AT A TIME)_
+
+![View all pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/26.jpg)
+
+Apply solder to all pins for perfect connections: _(NOTE: Picture shows both rows of pins, you should do it ONE ROW AT A TIME)_
+
+![Solder all pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/27.jpg)
+
 Cut off all the pins:
 
 ![Cut many pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/24.jpg)
 
-Repeat for the second row:
+Repeat for the second row: _(Follow the previous few steps to repeat for the second row)_
 
 ![Finished all pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/25.jpg)
-
-Flip the board over and remove the kapton tape:
-
-![View all pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/26.jpg)
-
-Apply solder to all pins for perfect connections:
-
-![Solder all pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/27.jpg)
 
 ### Boot test
 Edit the config.txt and put back into DPI mode, connect the LCD, and boot the Pi (click [HERE](https://github.com/geebles/Super-AIO/wiki/HDMI-DPI-Switch) for how to):
