@@ -91,10 +91,6 @@ By using the iron on the side, you need to solder the 2pin header to the Pi, thi
 
 ![Solder pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/15.jpg)
 
-Using side cutters, cut the header off as low as possible (without scratching the Pi PCB) :
-
-![Cut pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/16.jpg)
-
 Flip the board over and peel back the kapton tape a little bit, you should be able to see the tips of the 2pin headers in the middle of the through holes:
 
 ![View other side pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/17.jpg)
@@ -102,6 +98,10 @@ Flip the board over and peel back the kapton tape a little bit, you should be ab
 Solder these. You will find them fairly difficult as some are GROUND pins and they require a lot of heat to be able to melt the solder. Turn the iron up slighly if needed:
 
 ![Solder other side pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/18.jpg)
+
+Using side cutters, cut the header off as low as possible (without scratching the Pi PCB) :
+
+![Cut pins](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/V0.6C/PI_ZERO_GPIO/16.jpg)
 
 Repeat the same for the other end of the board. At this end also solder the '3.3V' solder jumper. Ignore the '5V' jumper it is not needed:
 
