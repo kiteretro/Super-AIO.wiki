@@ -10,6 +10,10 @@ An LCD issue is either a soldering issue, or a ribbon cable seating issue. Make 
 
 The PINK ones are the most important, if you have done these then the screen will show you 'something' .. when the TESTER image loads up, the TOP 3 COLOUR BARS should show RED, GREEN, and BLUE .. if any of them don't look like a smooth transition, then that is the colour area that needs fixing! You can see the image above for which pin does which colour, and re-work those.
 
+The PINK pins above are expanded in more detail in the following image. This image shows the mapping of Pi Pin to the LCD pin. Using a multimeter or a piece of wire you can check if the PI SIDE of the connector is connected to the LCD SIDE on the LCD CONNECTOR (probing the LCD side to the LCD connector not particularly useful even though it's physically easier to do. This also isn't foolproof because the pin may not actually be soldered correctly to the Pi yet still shows connection..):
+
+![Pinouts linking](https://i.imgur.com/7Az4uGl.png)
+
 ## Freezing on boot or doesn't boot properly
 This is most likely a bad connection on either of these two pins:
 
