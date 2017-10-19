@@ -5,6 +5,11 @@ Fitting this LCD is not as simple as the normal 320x240 one due to it being slig
 
 Here is a video of it in action: https://youtu.be/2dObgpBAJpc
 
+# Size
+Here are the physical dimensions of the LCD:
+
+![Size](https://i.imgur.com/6NaqdGY.png)
+
 ## SAIO Board Compatibility
 This LCD and adapter is compatible with ALL versions on the SAIO with the following notes:
 
