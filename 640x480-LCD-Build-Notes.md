@@ -42,11 +42,11 @@ These settings are NOT PERFECT but get the job done.. add these values to the EN
 
 KNOWN CAVEAT: This _scales_ the image down to fit, so there is slight blurring.. for this reason it is not 'pixel perfect'. I am working on a better pixel perfect scaling but it isn't ready yet..
 
-`overscan_left=0
-overscan_right=5
-overscan_top=10
-overscan_bottom=0
-overscan_scale=1`
+`overscan_left=0`
+`overscan_right=5`
+`overscan_top=10`
+`overscan_bottom=0`
+`overscan_scale=1`
 
 ## Building
 ### Preparing case for LCD
