@@ -1,5 +1,5 @@
 # LCD 640x480
-Fitting this LCD is not as simple as the normal 320x240 one due to it being slightly wider than the case and also the one edge of the LCD is quite thick. You do not have to follow all these steps of make the modifications if you don't want to, however you may see some of the metal/black stuff through the LCD cutout. These steps are mainly to try and reduce that, but it's not that easy..
+Fitting this LCD is not as simple as the normal 320x240 one due to it being slightly wider than the case and also the one edge of the LCD is quite thick. **You do not have to follow all these steps or make the modifications** if you don't want to, however you may see some of the metal/black stuff through the LCD cutout. These steps are mainly to try and reduce that, but it's not that easy..
 
 ![Quality](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/PRODUCTS/LCD_640x480/12.jpg)
 
@@ -36,6 +36,17 @@ This LCD isn't quite plug and play, the Arduino needs to be updated and also the
 6. Uncomment (remove the `#`s) the 640x480 LCD section, and comment (add the `#`s) to the 320x240 section so that it looks like:
 ![Enable 640x480](https://i.imgur.com/ZtFb5vZ.png)
 7. Plug in adapter and boot! Reverse step #6 to enable the 320x240 LCD
+
+### Overscan settings
+These settings are NOT PERFECT but get the job done.. add these values to the END of `/boot/config.txt`. Adjust the numbers depending on how it fits, the numbers below worked ok for me.
+
+KNOWN CAVEAT: This _scales_ the image down to fit, so there is slight blurring.. for this reason it is not 'pixel perfect'. I am working on a better pixel perfect scaling but it isn't ready yet..
+
+`overscan_left=0
+overscan_right=5
+overscan_top=10
+overscan_bottom=0
+overscan_scale=1`
 
 ## Building
 ### Preparing case for LCD
