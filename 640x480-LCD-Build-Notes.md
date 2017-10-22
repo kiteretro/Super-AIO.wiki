@@ -21,6 +21,9 @@ This LCD and adapter is compatible with ALL versions on the SAIO with the follow
 ### V0.5E1 and V0.6C
 Solder the included resistor here:
 ![Solder resistor](https://i.imgur.com/K6q48uO.png)
+
+Solder the included resistor ONTOP of the existing one. If you add solder to the RIGHT side of the resistor, and then with tweezers offer up the new resistor while melting the blob of solder, you can get one side to stick. Once stuck, solder the other side. THEN you can go back to the first side and add more solder to neaten it up :)
+
 ### V0.6C1
 Solder the SOLDER JUMPER here:
 ![Solder jumper](https://i.imgur.com/wq4Q8wQ.png)
