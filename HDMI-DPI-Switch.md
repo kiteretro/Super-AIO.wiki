@@ -7,8 +7,7 @@ Put SD into PC, open with NOTEPAD++ (don't use normal notepad) and remove the #'
 
 This is how it will look like if you are using HDMI instead of DPI
 
-`
-# uncomment if hdmi display is not detected and composite is being output
+`# uncomment if hdmi display is not detected and composite is being output
 #hdmi_force_hotplug=1
 
 # uncomment to force a specific HDMI mode (here we are forcing 800x480!)
@@ -44,5 +43,4 @@ This is how it will look like if you are using HDMI instead of DPI
 # framebuffer_height=480
 # display_rotate=3
 # dpi_output_format=287269 #bgr
-# hdmi_timings=480 1 5 5 14 640 1 3 3 3 0 0 0 60 0 32000000 1
-`
+# hdmi_timings=480 1 5 5 14 640 1 3 3 3 0 0 0 60 0 32000000 1`
