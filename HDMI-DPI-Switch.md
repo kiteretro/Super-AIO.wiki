@@ -12,6 +12,7 @@ This is how it will look like if you are using HDMI instead of DPI
 
 `# uncomment to force a specific HDMI mode (here we are forcing 800x480!)`
 `#hdmi_group=2`
+
 `#hdmi_mode=1`
 `#hdmi_mode=87`
 `#hdmi_cvt=800 480 60 6 0 0 0`
