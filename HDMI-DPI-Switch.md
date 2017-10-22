@@ -14,7 +14,9 @@ This is how it will look like if you are using HDMI instead of DPI
 `#hdmi_group=2`
 
 `#hdmi_mode=1`
+
 `#hdmi_mode=87`
+
 `#hdmi_cvt=800 480 60 6 0 0 0`
 
 `#######################`
