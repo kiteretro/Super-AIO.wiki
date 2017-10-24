@@ -24,7 +24,7 @@ Additional things to check are the LED 'PI_STS' (green) will be ON when the Pi i
 ## Testing USB on a PC
 On the top side of the board there is a 4pin connector called 'PIUSB'. This is the USB HUB INPUT connector, and if you have soldered your Pi to the board it will now connect the USB HUB to the Pi.. before you solder the Pi, what you can do is solder a 4pin connector to a MALE USB PLUG and plug it in to your PC. When the SAIO power switch is ON, your PC will detect a USB HUB + Arduino + USB AUDIO + USB WIFI. It means you can test everything out with your PC before soldering (FYI this is how USB is tested on boards before shipping).
 
-![SAIO USB PORT](https://i.imgur.com/3eDAysh.png)
+![SAIO USB PORT](http://i.imgur.com/FHcfJwH.jpg)
 
 ## ADVANCED LCD Debugging
 If you are not getting a display still, there is one final option which is to check that the 4 LINK PINK coloured pins (top of this page) are not broken and are actually connected to the LCD itself..
@@ -52,4 +52,6 @@ Using the + end of your LED/resistor that you soldered, place it on each of the 
 
 Use a very fine bit of wire to be able to probe the LCD pins. IDEALLY you can use the LEG of the resistor as this is generally pretty small!
 
-If the LED DOES NOT FLASH, then this pin needs to be re-worked until it does flash.
+If the LED DOES NOT FLASH, then this pin needs to be re-worked until it does flash. See the images for colour coded information on what goes where.
+
+6. Measure the voltage at the 'RESET' pin, it should read 3.3v. If it doesn't, please update arduino code and set the CORRECT board version number, or email me for support.
