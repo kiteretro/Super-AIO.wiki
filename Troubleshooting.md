@@ -33,6 +33,8 @@ If you are not getting a display still, there is one final option which is to ch
 
 ![LED](https://i.imgur.com/f8eMPnF.png)
 
+ALTERNATIVELY if your multi-meter reacts quickly, you can use that instead. An LED will be easier to see though.
+
 2. Solder the 'GND' pin of the LED to anywhere that is GND on the LCD SIDE of the board. Look up the Pi Pinout and you can pick one of those pins
 
 3. Burn this image to an SD card: https://www.mediafire.com/file/58dumg7rbrjw964/retropie-4.3-rpi1_zero_SAIO_LCDDEBUG_20171024-153753.zip
