@@ -24,4 +24,32 @@ Additional things to check are the LED 'PI_STS' (green) will be ON when the Pi i
 ## Testing USB on a PC
 On the top side of the board there is a 4pin connector called 'PIUSB'. This is the USB HUB INPUT connector, and if you have soldered your Pi to the board it will now connect the USB HUB to the Pi.. before you solder the Pi, what you can do is solder a 4pin connector to a MALE USB PLUG and plug it in to your PC. When the SAIO power switch is ON, your PC will detect a USB HUB + Arduino + USB AUDIO + USB WIFI. It means you can test everything out with your PC before soldering (FYI this is how USB is tested on boards before shipping).
 
-![SAIO USB PORT](http://i.imgur.com/FHcfJwH.jpg)
+![SAIO USB PORT](https://i.imgur.com/3eDAysh.png)
+
+## ADVANCED LCD Debugging
+If you are not getting a display still, there is one final option which is to check that the 4 LINK PINK coloured pins (top of this page) are not broken and are actually connected to the LCD itself..
+
+1. Get an LED (any will do, e.g. 3mm RED LED) and a resistor (any low value, e.g. 330R 1/4W) and solder as the following picture:
+
+![LED](https://i.imgur.com/f8eMPnF.png)
+
+2. Solder the 'GND' pin of the LED to anywhere that is GND on the LCD SIDE of the board. Look up the Pi Pinout and you can pick one of those pins
+
+3. Burn this image to an SD card: https://www.mediafire.com/file/58dumg7rbrjw964/retropie-4.3-rpi1_zero_SAIO_LCDDEBUG_20171024-153753.zip
+
+4. REMOVE THE LCD, Connect up HDMI, insert SD, insert micro USB into the SAIO, and turn it on (either power switch or putting tweezers in the boot hole).
+
+5. You will see the rpi start up and boot, eventually it will come to a screen saying:
+```
+GPIO 0 = PCLK  = 1 FLASH
+GPIO 1 = DEN   = 2 FLASH
+GPIO 2 = VSYNC = 3 FLASH
+GPIO 3 = HSYNC = 4 FLASH
+```
+Using the + end of your LED/resistor that you soldered, place it on each of the pins below one by one and observe how many (if at all) the LED flashes. It will flash every 5 seconds, so leave it held for a while.
+
+![LCD DEBUG](https://i.imgur.com/qC21CEr.png)
+
+Use a very fine bit of wire to be able to probe the LCD pins. IDEALLY you can use the LEG of the resistor as this is generally pretty small!
+
+If the LED DOES NOT FLASH, then this pin needs to be re-worked until it does flash.
