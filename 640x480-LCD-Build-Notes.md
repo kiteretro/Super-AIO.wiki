@@ -5,7 +5,25 @@ Fitting this LCD is not as simple as the normal 320x240 one due to it being slig
 
 Here is a video of it in action: https://youtu.be/2dObgpBAJpc
 
-# Size
+## Comparison with 320x240 display
+The following images show the 640x480 and the 320x240 side by side.
+NOTE that in the pictures the 320x240 looks like it has black bands, you can't actually see them with human eyes but the camera picks them up. Also note that on the 640x480 I had accidentally put width scaling on so the character is stretched slightly..
+
+![Comp1](https://i.imgur.com/D0lFiAA.jpg)
+![Comp2](https://i.imgur.com/mnZ0xY7.jpg)
+
+### Benefits
+* Higher resolution
+* Better game scaling up
+
+### Disadvantages
+* Harder to fit (it's physically too wide)
+* Harder to add supports to
+* Lower overall brightness
+* Lower vibrancy
+* Games don't actually run higher than 320x240, only menus in retropie would be clearer
+
+## Size
 Here are the physical dimensions of the LCD:
 
 ![Size](https://i.imgur.com/6NaqdGY.png)
