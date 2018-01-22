@@ -12,6 +12,13 @@ The through hole pins cannot be used in a standard way, because the Pi must be f
 * Prepare back half (back buttons, power switch, mode button, battery bay)
 * Test fit and close!
 
+## Soldering advice
+The following images are generally really good advice:
+
+![Solder](https://i.imgur.com/LFt8nuy.png)
+
+![Solder](https://i.imgur.com/EmPspim.png)
+
 ## Building with V0.6C
 
 ### Prepare the Pi
