@@ -21,17 +21,7 @@
 ### Pi 3
 * [SAIO v0.6c](https://github.com/geebles/Super-AIO/wiki/Pi-3-SAIO-v0.6C)
 ### Common
-* [Button holes cutout](https://github.com/geebles/Super-AIO/wiki/Button-holes)
-* [USB power cutout](https://github.com/geebles/Super-AIO/wiki/USB-Power-Port)
-* [LCD cutout](https://github.com/geebles/Super-AIO/wiki/LCD-Cutout)
-  * [LCD glue posts](https://github.com/geebles/Super-AIO/wiki/LCD-gluing-posts)
-  * [LCD HoolyHoo bracket](https://github.com/geebles/Super-AIO/wiki/LCD-HoolyHoo-Adapter)
 * [Back board solder](https://github.com/geebles/Super-AIO/wiki/Soldering-up-the-Back-Board)
 * [Power switch and mode button solder](https://github.com/geebles/Super-AIO/wiki/Power-Switch-and-MODE-Button)
-* [Back buttons cutout](https://github.com/geebles/Super-AIO/wiki/Back-Buttons)
-* [Battery bay cutout](https://github.com/geebles/Super-AIO/wiki/Remove-Battery-Bay)
-* [Speaker fitting](https://github.com/geebles/Super-AIO/wiki/Speaker-Fitting)
-* Joystick fitting
-* [Closing up the case](https://github.com/geebles/Super-AIO/wiki/Closing-Up)
 ### 640x480 LCD
 * [How to fit](https://github.com/geebles/Super-AIO/wiki/640x480-LCD-Build-Notes)
