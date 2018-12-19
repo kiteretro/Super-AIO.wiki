@@ -7,11 +7,11 @@ This can be done by launching the build in DOSBox mapper. For the following step
 
 To launch the mapper tool run the following commands in a terminal (press _F4_ on your keyboard to exit Emulationstation):
 
- `cd /opt/retropie/emulators/dosbox/bin` (<-- might not be required)
+ `cd /opt/r*/emulators/dosbox/bin` (<-- might not be required)
 
  `dosbox -startmapper`
 
-Alternatively you can press _CTRL+F1_ if you launched DOSBox from Emulationstation (Retropie). 
+Alternatively you can press _CTRL+F1_ if you launched DOSBox from menu. 
 
 
 ![SAIO](https://s19.postimg.org/rtz7g0o43/DOSBox.png)
@@ -41,7 +41,6 @@ Further info will follow soon...
 
 ### See Also
 
-* [How to add games to RetroPie and launch them directly from EmulationStation.](http://dosonthepi.blogspot.co.uk/2015/01/run-dos-games-in-retropie_15.html#add-dosgames)
 * [How to configure USB game controllers in DOSBox.](http://dosonthepi.blogspot.co.uk/2015/01/configure-game-controllers-in-dosbox_29.html)
 * [How to create a default (arcade) mapping for game controllers in DOSBox.](http://dosonthepi.blogspot.co.uk/2015/02/default-arcade-mapping-for-dosbox.html)
 * [How to configure DOSBOX for individual games.](http://dosonthepi.blogspot.co.uk/2015/02/dosbox-configuration-for-individual.html)
