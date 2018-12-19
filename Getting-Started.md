@@ -50,7 +50,7 @@ Seriously, the kapton tape is a requirement! Without it you risk bridging the US
 
 ## Software Required
 The following software is required to complete this project:
-* RetroPie image (pre-made image available here: https://github.com/geebles/Super-AIO/releases) 
+* Software image available here: https://github.com/geebles/Super-AIO/releases
 * Win32DiskImager (to burn the .img to the SD card)
 * PuTTY (to ssh into the Pi)
 
