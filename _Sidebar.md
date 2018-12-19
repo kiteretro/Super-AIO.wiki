@@ -11,8 +11,6 @@
 ## Software Setup
 * Flashing software onto Pi
 * [Updating Arduino code](https://github.com/geebles/Super-AIO/wiki/Updating-Arduino-Code)
-* [Configure Game Controllers in DOSBox](https://github.com/geebles/Super-AIO/wiki/Configure-Game-Controllers)
-* [C64 Audio Fix](https://github.com/geebles/Super-AIO/wiki/C64-Audio-Fix)
 ## [Hardware (PCBs)](https://github.com/geebles/Super-AIO/wiki/Hardware)
 * [Adding a fan without the Pi3 Adapter](https://github.com/geebles/Super-AIO/wiki/Adding-fan-to-SAIO-without-the-Pi3-Adapter)
 ## [Build Guides](https://github.com/geebles/Super-AIO/wiki/Build-Guides)
