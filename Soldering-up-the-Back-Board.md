@@ -33,10 +33,6 @@ When complete it should look as follows:
 
 ![](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/COMMON/SAIO_BACKBOARD/7.jpg)
 
-Test fit:
-
-![](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/COMMON/SAIO_BACKBOARD/8.jpg)
-
 ## Soldering the USB port
 
 Prepare the USB port by bending the legs down as shown TOWARDS the seam line on the USB port. Apply a little solder to the tips:
@@ -58,15 +54,3 @@ It should look like this from the edge:
 Check for fit and add solder to the big holes. You will need to hold the iron against the USB port itself for a little while to get the heat in to it for the solder to melt and attach to the port:
 
 ![](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/COMMON/SAIO_BACKBOARD/13.jpg)
-
-Final test fit:
-
-![](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/COMMON/SAIO_BACKBOARD/14.jpg)
-
-Check for fit with the case:
-
-![](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/COMMON/SAIO_BACKBOARD/15.jpg)
-
-Apply kapton tape to the back, and note where the wires go:
-
-![](https://github.com/geebles/Super-AIO/raw/master/docs/IMAGES/SAIO/COMMON/SAIO_BACKBOARD/16.jpg)
