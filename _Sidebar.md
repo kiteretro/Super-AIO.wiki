@@ -18,6 +18,5 @@
 * [SAIO v0.6c](https://github.com/geebles/Super-AIO/wiki/Pi-3-SAIO-v0.6C)
 ### Common
 * [Back board solder](https://github.com/geebles/Super-AIO/wiki/Soldering-up-the-Back-Board)
-* [Power switch and mode button solder](https://github.com/geebles/Super-AIO/wiki/Power-Switch-and-MODE-Button)
 ### 640x480 LCD
 * [How to fit](https://github.com/geebles/Super-AIO/wiki/640x480-LCD-Build-Notes)
