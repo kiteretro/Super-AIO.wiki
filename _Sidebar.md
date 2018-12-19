@@ -11,7 +11,7 @@
 * [Updating Arduino code](https://github.com/geebles/Super-AIO/wiki/Updating-Arduino-Code)
 ## [Hardware (PCBs)](https://github.com/geebles/Super-AIO/wiki/Hardware)
 * [Adding a fan without the Pi3 Adapter](https://github.com/geebles/Super-AIO/wiki/Adding-fan-to-SAIO-without-the-Pi3-Adapter)
-## [Build Guides](https://github.com/geebles/Super-AIO/wiki/Build-Guides)
+## Build Guides
 ### Pi Zero
 * [SAIO v0.6c](https://github.com/geebles/Super-AIO/wiki/Pi-Zero-SAIO-v0.6c)
 ### Pi 3
