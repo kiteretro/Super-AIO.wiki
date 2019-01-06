@@ -37,7 +37,7 @@ ALTERNATIVELY if your multi-meter reacts quickly, you can use that instead. An L
 
 2. Solder the 'GND' pin of the LED to anywhere that is GND on the LCD SIDE of the board. Look up the Pi Pinout and you can pick one of those pins
 
-3. Burn this image to an SD card: https://www.mediafire.com/file/58dumg7rbrjw964/retropie-4.3-rpi1_zero_SAIO_LCDDEBUG_20171024-153753.zip
+3. Burn this image to an SD card: [link](https://www.mediafire.com/file/58dumg7rbrjw964/retropie-4.3-rpi1_zero_SAIO_LCDDEBUG_20171024-153753.zip)
 
 4. REMOVE THE LCD, Connect up HDMI, insert SD, insert micro USB into the SAIO, and turn it on (either power switch or putting tweezers in the boot hole).
 
