@@ -1,5 +1,4 @@
 # [WIKI HOME PAGE](https://github.com/geebles/Super-AIO/wiki)
-## [Getting Started](https://github.com/geebles/Super-AIO/wiki/Getting-Started)
 * [Running in 'TESTER' mode](https://github.com/geebles/Super-AIO/wiki/TESTER-Mode)
 * [Change between HDMI/DPI output](https://github.com/geebles/Super-AIO/wiki/HDMI-DPI-Switch)
 ## Troubleshooting
