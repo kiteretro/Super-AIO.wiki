@@ -1,5 +1,5 @@
 # Super AIO Guide
-Welcome to the Super AIO wiki! This wiki provides information on how to set up, install software on and test the Super AIO. There is also an FAQ page for troubleshooting.
+Welcome to the Super AIO wiki! This wiki provides information on how to set up the Super AIO. There is also an FAQ page for troubleshooting.
 
 ## [How to set up the Super AIO](wiki/NAME)
 ## [Super AIO FAQ](wiki/NAME)
